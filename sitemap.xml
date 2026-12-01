@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 검색에 나와야 할 공개 화면만. 앱 화면(#/…)은 해시 주소라 검색엔진이 따로 받지 않는다. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://shiftmint.etudes.kr/</loc></url>
+  <url><loc>https://shiftmint.etudes.kr/weekly-holiday-pay.html</loc></url>
+</urlset>
